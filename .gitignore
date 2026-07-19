@@ -1,0 +1,14 @@
+/agentic-crm-api/vendor/
+/agentic-crm-api/node_modules/
+/agentic-crm-api/.env
+/agentic-crm-api/storage/
+/agentic-crm-api/public/hot
+/agentic-crm-api/public/storage
+/agentic-crm-api/bootstrap/cache/
+
+/agentic-crm-spa/node_modules/
+/agentic-crm-spa/dist/
+/agentic-crm-spa/.env
+
+.DS_Store
+*.log
